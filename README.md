@@ -1,6 +1,6 @@
 # ownCloud for TerraMaster TOS
 
-用于 TerraMaster TOS 的容器应用说明与发布准备材料。
+用于 TerraMaster TOS 的 ownCloud 文件同步、共享与 Web 管理应用说明和发布准备材料。
 
 ## 应用信息
 
@@ -14,7 +14,7 @@
 docker run -d --name owncloud --restart unless-stopped -e TZ=Asia/Shanghai owncloud/server:11.1.0-20261123
 ```
 
-请按上游文档配置持久化目录和端口；仓库不包含密码、令牌或私钥。
+官方 Compose 部署使用 ownCloud、MariaDB 和 Redis 三个服务，Web 容器端口为 8080；本仓库映射宿主端口 10085，并持久化 `./files`、`./mysql` 和 `./redis`。部署时请替换示例密码。
 
 ## 状态
 
