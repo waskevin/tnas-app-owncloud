@@ -1,6 +1,5 @@
 # ownCloud for TerraMaster TOS
 
-用于 TerraMaster TOS 的 ownCloud 文件同步、共享与 Web 管理应用说明和发布准备材料。
 
 ## 应用信息
 
@@ -18,7 +17,4 @@ docker run -d --name owncloud --restart unless-stopped -e TZ=Asia/Shanghai owncl
 
 ## 状态
 
-- 本地说明材料已准备。
 - x86_64 运行预检：已通过（登录页面可访问）。
-- TerraMaster 审核：未提交。
-- 本仓库仅用于应用说明与打包准备。
